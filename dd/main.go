@@ -9,11 +9,6 @@ import (
 	"ccdd/engine"
 )
 
-/*
-read an input from the commandline (if=stdin), parse the input as key,value pair, check to see if the key is in the
-global list of keys, if it is execute its logic otherwise raise an error and stop the execution.
-*/
-
 func main() {
 	cfg, err := commandparser.Parse(os.Args[1:])
 	if err != nil {
